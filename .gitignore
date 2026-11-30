@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Build & Vite cache
+dist/
+dist-ssr/
+.vite/
+
+# Local env & overrides
+.env
+.env.*
+*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# AI & agent files
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+llms.txt
+.agent/
+.agents/
+.claude/
+.cursor/
+.gemini/
+.windsurf/
+.copilot/
